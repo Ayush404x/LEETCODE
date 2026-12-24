@@ -4,10 +4,10 @@ public:
         int n=nums.size();
         vector<int>ans(n);
 
-        for(int i =0 ; i < n; i++)
+        for(int i =0 ; i < n; i++)//time complexity is O(n)
         {
-            int index = nums[i];
-            ans[i] = nums[index];
+           ans[i] = nums[nums[i]];
+        
         }
         return ans;
     }
